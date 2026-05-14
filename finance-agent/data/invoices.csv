@@ -1,0 +1,11 @@
+invoice_no,client_name,amount,due_date,payment_link,contact_email,follow_up_count
+INV-001,Acme Corp,4500.00,2026-05-12,https://pay.example.com/INV-001,accounts@acmecorp.com,0
+INV-002,GlobalTech Ltd,12000.00,2026-04-30,https://pay.example.com/INV-002,finance@globaltech.com,1
+INV-003,Sunrise Retail,750.50,2026-04-20,https://pay.example.com/INV-003,ap@sunriseretail.com,2
+INV-004,BlueSky Ventures,31000.00,2026-04-05,https://pay.example.com/INV-004,cfo@blueskyventures.com,3
+INV-005,NovaBuild Inc,5250.00,2026-05-08,https://pay.example.com/INV-005,billing@novabuild.com,0
+INV-006,Horizon Foods,9900.00,2026-04-15,https://pay.example.com/INV-006,payments@horizonfoods.com,2
+INV-007,Sterling Media,2200.00,2026-03-10,https://pay.example.com/INV-007,accounts@sterlingmedia.com,4
+INV-008,Quantum Labs,17500.00,2026-05-05,https://pay.example.com/INV-008,finance@quantumlabs.com,1
+INV-009,Pacific Traders,600.00,2026-05-20,https://pay.example.com/INV-009,ap@pacifictraders.com,0
+INV-010,Redwood Partners,8800.00,2026-04-22,https://pay.example.com/INV-010,accounts@redwoodpartners.com,3

@@ -1,0 +1,17 @@
+# Environment secrets — never commit
+.env
+
+# Database logs
+logs/
+*.db
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# OS files
+.DS_Store
+Thumbs.db
