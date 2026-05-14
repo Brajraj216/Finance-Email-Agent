@@ -1,8 +1,5 @@
 """
-app.py — Streamlit Dashboard for the Finance Credit Follow-Up Agent.
- 
-Run:
-    streamlit run app.py
+app.py – Streamlit dashboard for finance agent.
 """
 import sqlite3
 import os
@@ -172,7 +169,7 @@ html, body, [class*="css"] {
 """, unsafe_allow_html=True)
  
  
-# ── Load data ──────────────────────────────────────────────────────────────────
+# Load data
 @st.cache_data(ttl=10)
 def load_data() -> pd.DataFrame:
     if not os.path.exists(DB_PATH):
@@ -184,7 +181,7 @@ def load_data() -> pd.DataFrame:
  
 df = load_data()
  
-# ── Header ─────────────────────────────────────────────────────────────────────
+# Header
 col_title, col_refresh = st.columns([6, 1])
 with col_title:
     st.markdown("""
@@ -205,7 +202,7 @@ if df.empty:
     st.info("No audit logs yet. Run `python run_agent.py` first.")
     st.stop()
  
-# ── KPIs ───────────────────────────────────────────────────────────────────────
+# KPIs
 total       = len(df)
 sent        = len(df[df["status"].str.contains("Sent", na=False)])
 escalated   = len(df[df["status"].str.contains("Escalat", na=False)])
@@ -243,7 +240,7 @@ st.markdown(f"""
 </div>
 """, unsafe_allow_html=True)
  
-# ── Charts ─────────────────────────────────────────────────────────────────────
+# Charts
 chart_col1, chart_col2 = st.columns(2)
  
 STAGE_ORDER  = ["Stage 1", "Stage 2", "Stage 3", "Stage 4", "Escalation Flag"]
@@ -305,7 +302,7 @@ with chart_col2:
  
 st.markdown("<br>", unsafe_allow_html=True)
  
-# ── Audit Trail ────────────────────────────────────────────────────────────────
+# Audit Trail
 st.markdown('<p class="section-header">📄 Audit Trail</p>', unsafe_allow_html=True)
  
 filter_col1, filter_col2 = st.columns([2, 5])
@@ -345,7 +342,7 @@ st.dataframe(
  
 st.markdown("<br>", unsafe_allow_html=True)
  
-# ── Email Preview ──────────────────────────────────────────────────────────────
+# Email Preview
 st.markdown('<p class="section-header">📧 Email Preview</p>', unsafe_allow_html=True)
  
 sent_df = df[df["status"].str.contains("Sent", na=False)]

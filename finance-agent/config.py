@@ -1,6 +1,5 @@
 """
-config.py — Central configuration loader.
-Reads from .env and exposes all settings as constants.
+config.py – Central configuration loader.
 """
 import os
 from dotenv import load_dotenv
